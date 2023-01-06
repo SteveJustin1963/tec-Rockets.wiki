@@ -15,90 +15,80 @@ Let's say we have a small model rocket with a mass of 0.5 kg, and we want to cal
 
 To calculate the specific impulse, we first need to find the effective exhaust velocity of the engine. We can do this using the following equation:
 
+```
 Effective exhaust velocity = (Thrust * Burn time) / (Mass of rocket + Mass of fuel)
-
 Plugging in the values from our example, we get:
-
 Effective exhaust velocity = (10 N * 2 s) / (0.5 kg + 0.1 kg)
-
 = 20 m/s
+```
 
 Now that we have the effective exhaust velocity, we can use it to calculate the specific impulse using the following equation:
-
+```
 Specific impulse = Effective exhaust velocity / Standard gravitational acceleration
-
 Plugging in the values from our example, we get:
-
 Specific impulse = 20 m/s / 9.81 m/s^2
-
 = 2.04 seconds
+```
 
 So, the specific impulse of the engine in our example is 2.04 seconds. This means that the engine is able to generate a thrust of 1 N for 2.04 seconds using 1 kg of fuel.
 
 To reach an altitude of 1 km, we will need to calculate the delta-v required to get there. Delta-v is a measure of the change in velocity that a rocket must undergo to reach a particular destination.
-
+```
 To calculate delta-v, we can use the following equation:
-
 Delta-v = Isp * g * ln(M0 / Mf)
+```
 
 Where Isp is the specific impulse of the rocket's engine, g is the standard gravitational acceleration (9.81 m/s^2), M0 is the initial mass of the rocket (including fuel), and Mf is the final mass of the rocket (including fuel).
 
 Let's say we have a small model rocket with a mass of 0.5 kg, and we want to calculate the delta-v required to reach an altitude of 1 km. The rocket has a specific impulse of 2.5 seconds and is carrying 0.1 kg of fuel.
 
 Plugging these values into the equation, we get:
-
+```
 Delta-v = 2.5 s * 9.81 m/s^2 * ln(0.6 kg / 0.5 kg)
-
 = 3.33 m/s
-
+```
 So, to reach an altitude of 1 km, our small model rocket will need to undergo a change in velocity of 3.33 m/s. This will require a certain amount of fuel, which can be calculated using the rocket's specific impulse and the desired delta-v.
 
 To reach an altitude of 1000 m, the size of the rocket itself will not change. However, the amount of fuel required to reach this altitude will depend on the specific impulse of the rocket's engine and the desired change in velocity (delta-v).
 
 The amount of fuel required can be calculated using the following equation:
-
+```
 Fuel required = (M0 - Mf) / (Isp * g)
-
+```
 Where M0 is the initial mass of the rocket (including fuel), Mf is the final mass of the rocket (including fuel), Isp is the specific impulse of the rocket's engine, and g is the standard gravitational acceleration (9.81 m/s^2).
 
 For example, let's say we have a small model rocket with a mass of 0.5 kg, and we want to calculate the amount of fuel required to reach an altitude of 1000 m. The rocket has a specific impulse of 2.5 seconds and will require a delta-v of 3.33 m/s to reach this altitude.
 
 Plugging these values into the equation, we get:
-
+```
 Fuel required = (0.5 kg - Mf) / (2.5 s * 9.81 m/s^2)
-
 = (0.5 kg - Mf) / 24.53
-
+```
 To find the final mass of the rocket (Mf), we can rearrange the equation to solve for Mf:
-
+```
 Mf = M0 - (Fuel required * Isp * g)
-
+```
 Plugging in the values from our example, we get:
-
+```
 Mf = 0.5 kg - (Fuel required * 2.5 s * 9.81 m/s^2)
-
 = 0.5 kg - (Fuel required * 24.53)
-
+```
 Solving for Fuel required, we get:
-
+```
 Fuel required = (0.5 kg - Mf) / 24.53
-
 = (0.5 kg - Mf) / (2.5 s * 9.81 m/s^2)
-
 Substituting the value for delta-v, we get:
-
 Fuel required = 3.33 m/s / (2.5 s * 9.81 m/s^2)
-
 = 0.013 kg
-
+```
 So, to reach an altitude of 1000 m, our small model rocket will need an additional 0.013 kg of fuel. This will increase the total mass of the rocket by 0.013 kg, but the size of the rocket itself will not change.
 
 To calculate the optimal size and fuel requirements for a rocket to reach an altitude of 5 km, we will need to consider the specific impulse of the rocket's engine and the desired change in velocity (delta-v).
 
 The amount of fuel required can be calculated using the following equation:
-
+```
 Fuel required = (M0 - Mf) / (Isp * g)
-
+```
 Where M0 is the initial mass of the rocket (including fuel), Mf is the final mass of the rocket (including fuel), Isp is the specific impulse of the rocket's engine, and g is the standard gravitational acceleration (9.81 m/s^2).
 
 To find the optimal size for the rocket, we can start by assuming a certain size for the rocket and then solving for the required fuel using the above equation. We can then iterate on the size of the rocket until we find the optimal size that minimizes the amount of fuel required.
@@ -106,91 +96,63 @@ To find the optimal size for the rocket, we can start by assuming a certain size
 For example, let's say we want to find the optimal size for a rocket to reach an altitude of 5 km with a specific impulse of 2.5 seconds. We will assume a mass for the rocket and solve for the required fuel using the equation above. We can then iterate on the mass of the rocket until we find the optimal size.
 
 If we start with a mass of 0.5 kg for the rocket, we can calculate the required fuel using the following equation:
-
+```
 Fuel required = (0.5 kg - Mf) / (2.5 s * 9.81 m/s^2)
-
+```
 To find the final mass of the rocket (Mf), we can rearrange the equation to solve for Mf:
-
+```
 Mf = M0 - (Fuel required * Isp * g)
-
 Plugging in the values from our example, we get:
-
 Mf = 0.5 kg - (Fuel required * 2.5 s * 9.81 m/s^2)
-
 = 0.5 kg - (Fuel required * 24.53)
-
 Solving for Fuel required, we get:
-
 Fuel required = (0.5 kg - Mf) / 24.53
-
 = (0.5 kg - Mf) / (2.5 s * 9.81 m/s^2)
-
+```
 To find the delta-v required to reach an altitude of 5 km, we can use the following equation:
-
+```
 Delta-v = Isp * g * ln(M0 / Mf)
-
 Plugging in the values from our example, we get:
-
 Delta-v = 2.5 s * 9.81 m/s^2 * ln(0.5 kg / Mf)
-
+```
 We can then iterate on the mass of the rocket until we find the optimal size that minimizes the amount of fuel required to reach a delta-v of 9.81 m/s.
 
 Let's say we want to find the optimal size for a rocket to reach an altitude of 5 km with a specific impulse of 2.5 seconds and a desired delta-v of 9.81 m/s.
 
 We can start by assuming a mass for the rocket and solving for the required fuel using the following equation:
-
+```
 Fuel required = (M0 - Mf) / (Isp * g)
-
+```
 Where M0 is the initial mass of the rocket (including fuel), Mf is the final mass of the rocket (including fuel), Isp is the specific impulse of the rocket's engine, and g is the standard gravitational acceleration (9.81 m/s^2).
-
+```
 Let's start with a mass of 0.5 kg for the rocket. Plugging these values into the equation, we get:
-
 Fuel required = (0.5 kg - Mf) / (2.5 s * 9.81 m/s^2)
-
 To find the final mass of the rocket (Mf), we can rearrange the equation to solve for Mf:
-
 Mf = M0 - (Fuel required * Isp * g)
-
 Plugging in the values from our example, we get:
-
 Mf = 0.5 kg - (Fuel required * 2.5 s * 9.81 m/s^2)
-
 = 0.5 kg - (Fuel required * 24.53)
-
 Solving for Fuel required, we get:
-
 Fuel required = (0.5 kg - Mf) / 24.53
-
 = (0.5 kg - Mf) / (2.5 s * 9.81 m/s^2)
-
 To find the delta-v required to reach an altitude of 5 km, we can use the following equation:
-
 Delta-v = Isp * g * ln(M0 / Mf)
-
 Plugging in the values from our example, we get:
-
 Delta-v = 2.5 s * 9.81 m/s^2 * ln(0.5 kg / Mf)
-
 = 9.81 m/s
-
+```
 We can see that with a mass of 0.5 kg for the rocket and a desired delta-v of 9.81 m/s, we are able to reach an altitude of 5 km.
 
 We can then iterate on the mass of the rocket to see if we can find a smaller size that still meets our delta-v requirement. For example, if we decrease the mass of the rocket to 0.4 kg, the required fuel and delta-v will change as follows:
-
+```
 Fuel required = (0.4 kg - Mf) / (2.5 s * 9.81 m/s^2)
-
 Mf = 0.4 kg - (Fuel required * 2.5 s * 9.81 m/s^2)
-
 = 0.4 kg - (Fuel required * 24.53)
-
 Fuel required = (0.4 kg - Mf) / 24.53
-
 = (0.4 kg - Mf) / (2.5 s * 9.81 m/s^2)
-
 Delta-v = 2.5 s * 9.81 m/s^2 * ln(0.4 kg / Mf)
-
 = 9.81 m/s
-
+```
 We can see that even with a smaller mass for the rocket, we are still able to reach an altitude of 5 km with a delta-v of 9.81 m/s.
 
 We can continue iterating
@@ -241,24 +203,24 @@ Overall, solid rocket motors are a good choice for model rockets due to their si
 
 ## make my own, whats the best
 If you are interested in making your own solid rocket fuel for a model rocket, there are a few different recipes you can use.
-
 One common recipe uses sugar and potassium nitrate (also known as saltpeter) as the primary ingredients. To make this fuel, you will need the following materials:
+- Sugar
+- Potassium nitrate
+- Water
+- A saucepan
+- A stirring spoon
+- A thermometer
+- A mold or container for the fuel
 
-Sugar
-Potassium nitrate
-Water
-A saucepan
-A stirring spoon
-A thermometer
-A mold or container for the fuel
 Here is a general recipe for making sugar-based rocket fuel:
 
-Combine equal parts sugar and potassium nitrate in the saucepan.
-Add a small amount of water (just enough to moisten the mixture) and stir until the ingredients are well combined.
-Heat the mixture over medium heat, stirring constantly, until it reaches a temperature of about 300-350 degrees Fahrenheit.
-Remove the mixture from the heat and allow it to cool slightly.
-Press the mixture into the mold or container, using a spoon or your hands to compact it tightly.
-Allow the fuel to cool and harden completely before using it in your rocket.
+- Combine equal parts sugar and potassium nitrate in the saucepan.
+- Add a small amount of water (just enough to moisten the mixture) and stir until the ingredients are well combined.
+- Heat the mixture over medium heat, stirring constantly, until it reaches a temperature of about 300-350 degrees Fahrenheit.
+- Remove the mixture from the heat and allow it to cool slightly.
+- Press the mixture into the mold or container, using a spoon or your hands to compact it tightly.
+- Allow the fuel to cool and harden completely before using it in your rocket.
+
 This recipe will make a small batch of rocket fuel that can be used in a small model rocket. You can adjust the quantities of the ingredients as needed to make more or less fuel.
 
 It is important to be careful when handling any type of rocket fuel, as it can be potentially dangerous. Be sure to follow all safety guidelines and use appropriate protective gear when working with these materials.
@@ -266,21 +228,22 @@ It is important to be careful when handling any type of rocket fuel, as it can b
 ## another recipe for making a solid rocket fuel at home:
 
 Materials needed:
+- Potassium nitrate
+- Dextrin
+- Water
+- A saucepan
+- A stirring spoon
+- A mold or container for the fuel
 
-Potassium nitrate
-Dextrin
-Water
-A saucepan
-A stirring spoon
-A mold or container for the fuel
 Instructions:
 
-Combine equal parts potassium nitrate and dextrin in the saucepan.
-Add a small amount of water (just enough to moisten the mixture) and stir until the ingredients are well combined.
-Heat the mixture over medium heat, stirring constantly, until it reaches a temperature of about 300-350 degrees Fahrenheit.
-Remove the mixture from the heat and allow it to cool slightly.
-Press the mixture into the mold or container, using a spoon or your hands to compact it tightly.
-Allow the fuel to cool and harden completely before using it in your rocket.
+- Combine equal parts potassium nitrate and dextrin in the saucepan.
+- Add a small amount of water (just enough to moisten the mixture) and stir until the ingredients are well combined.
+- Heat the mixture over medium heat, stirring constantly, until it reaches a temperature of about 300-350 degrees Fahrenheit.
+- Remove the mixture from the heat and allow it to cool slightly.
+- Press the mixture into the mold or container, using a spoon or your hands to compact it tightly.
+- Allow the fuel to cool and harden completely before using it in your rocket.
+
 This recipe will make a small batch of rocket fuel that can be used in a small model rocket. You can adjust the quantities of the ingredients as needed to make more or less fuel.
 
 As with any rocket fuel, it is important to be careful when handling these materials and to follow all safety guidelines. Use appropriate protective gear and follow all instructions carefully to ensure a safe and successful launch.
@@ -289,20 +252,22 @@ As with any rocket fuel, it is important to be careful when handling these mater
 
 Materials needed:
 
-Potassium nitrate
-Polyvinyl alcohol (PVA)
-Water
-A saucepan
-A stirring spoon
-A mold or container for the fuel
+- Potassium nitrate
+- Polyvinyl alcohol (PVA)
+- Water
+- A saucepan
+- A stirring spoon
+- A mold or container for the fuel
+
 Instructions:
 
-Combine equal parts potassium nitrate and PVA in the saucepan.
-Add a small amount of water (just enough to moisten the mixture) and stir until the ingredients are well combined.
-Heat the mixture over medium heat, stirring constantly, until it reaches a temperature of about 300-350 degrees Fahrenheit.
-Remove the mixture from the heat and allow it to cool slightly.
-Press the mixture into the mold or container, using a spoon or your hands to compact it tightly.
-Allow the fuel to cool and harden completely before using it in your rocket.
+- Combine equal parts potassium nitrate and PVA in the saucepan.
+- Add a small amount of water (just enough to moisten the mixture) and stir until the ingredients are well combined.
+- Heat the mixture over medium heat, stirring constantly, until it reaches a temperature of about 300-350 degrees Fahrenheit.
+- Remove the mixture from the heat and allow it to cool slightly.
+- Press the mixture into the mold or container, using a spoon or your hands to compact it tightly.
+- Allow the fuel to cool and harden completely before using it in your rocket.
+
 This recipe will make a small batch of rocket fuel that can be used in a small model rocket. You can adjust the quantities of the ingredients as needed to make more or less fuel.
 
 PVA is a stronger and more flexible material than some of the other ingredients used in solid rocket fuel recipes, which may allow the fuel to lift a heavier payload. However, it is important to carefully consider the size and capabilities of your rocket and the payload you wish to lift to ensure that the fuel you choose is suitable for your needs.
@@ -317,14 +282,12 @@ The best way to calculate the size of a nozzle for a DIY rocket fuel is to use a
 For example, let's say you are working with a rocket fuel that has a burn rate of 5 m/s, an exhaust pressure of 50 psi, and is a solid fuel. Using a nozzle calculator, you can enter this information and it will provide you with the size of the nozzle needed: 0.637 in. show the maths
 
 This calculation is performed using the following formula:
-
+```
 Nozzle size (in) = (2*Burn rate (m/s)) / (Exhaust pressure (psi) * 0.000145038)
-
 Plugging in the information from the example, we get:
-
 Nozzle size (in) = (2*5 m/s) / (50 psi * 0.000145038)
-
 Nozzle size (in) = 0.637 in.
+```
 
-```https://www.omnicalculator.com/physics/rocket-thrust```
+https://www.omnicalculator.com/physics/rocket-thrust
 
