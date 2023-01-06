@@ -1,3 +1,7 @@
+
+![image](https://user-images.githubusercontent.com/58069246/210954457-0d88ad41-e2f8-48a5-b327-5658ac10917d.png)
+
+
 ## Specific impulse (Isp) 
 is a measure of how efficiently a rocket engine uses its fuel to create thrust. It is directly proportional to the effective exhaust velocity of the engine, which is the speed at which the exhaust gases are expelled from the engine. A rocket engine with a higher specific impulse is more efficient, as it can generate the same amount of thrust using less fuel. This means that a rocket with a high specific impulse engine can more efficiently gain altitude and velocity.
 
