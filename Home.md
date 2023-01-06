@@ -199,4 +199,132 @@ We can continue iterating
 ## rocket motor classification
 - https://en.wikipedia.org/wiki/Model_rocket_motor_classification
 
+## The best type of model rocket 
+will depend on your specific needs and preferences. There are many different types of model rockets available, each with their own unique features and capabilities.
+
+Here are a few factors to consider when choosing a model rocket:
+- Size: Model rockets come in a range of sizes, from small, hand-held rockets to large, high-performance rockets. Consider the size of the rocket that best fits your needs.
+- Skill level: Model rockets are available in a range of skill levels, from beginner to advanced. Consider your skill level and choose a rocket that is suitable for your experience.
+- Type of propulsion: Model rockets can be powered by a variety of propulsion systems, including solid rocket motors, hybrid rocket motors, and liquid rocket engines. Consider the type of propulsion that best fits your needs and interests.
+- Recovery system: Model rockets typically have a recovery system to allow them to return to the ground safely. Recovery systems can be simple, such as a parachute, or more complex, such as a glider. Consider the type of recovery system that best fits your needs and preferences.
+- Cost: Model rockets can range in price from a few dollars to several hundred dollars or more. Consider your budget and choose a rocket that fits within your price range.
+
+Ultimately, the best type of model rocket for you will depend on your specific needs and preferences. It may be helpful to do some research and talk to other model rocket enthusiasts to get a better idea of the options available and which type of rocket might be the best fit for you.
+
+
+## gunpowder a good fuel ?
+Gunpowder, also known as black powder, is a mixture of sulfur, charcoal, and potassium nitrate that has been used as a propellant for centuries. It is relatively simple to make and has a relatively low cost, which has made it a popular choice for use in small arms and artillery.
+
+However, gunpowder is not a particularly efficient rocket fuel. It has a low specific impulse (a measure of how efficiently a rocket uses its fuel to generate thrust) compared to other rocket fuels, such as hydrocarbons or solid rocket motors. This means that a rocket using gunpowder as fuel will require a larger mass of fuel to generate a given amount of thrust compared to a rocket using a more efficient fuel.
+
+Additionally, gunpowder is not a very stable fuel, and can be prone to spontaneous ignition or explosion. This makes it relatively unsafe to use in rockets, especially larger rockets that require a more stable fuel.
+
+Overall, gunpowder is not a particularly good choice as a rocket fuel, due to its low specific impulse and relatively unstable nature. There are more efficient and safer fuels available for use in rocket engines.
+
+## better fuel?
+There are many different types of fuels that can be used in rocket engines, each with their own unique characteristics and performance capabilities. Some common rocket fuels include:
+- Hydrocarbons: Hydrocarbons, such as kerosene and methane, are widely used as rocket fuels due to their high energy density and relatively low cost. They are commonly used as the primary fuel in liquid rocket engines.
+- Solid rocket motors: Solid rocket motors use a solid fuel and an oxidizer (a substance that provides oxygen for the chemical reaction) to generate thrust. They are relatively simple and cheap to manufacture, and are commonly used in smaller rockets and missiles.
+- Hybrid rocket motors: Hybrid rocket motors use a solid fuel and a liquid or gaseous oxidizer to generate thrust. They offer some of the benefits of both liquid and solid rocket engines, and are commonly used in small- to medium-sized rockets.
+- Cryogenic fuels: Cryogenic fuels, such as liquid hydrogen and liquid oxygen, have extremely low boiling points and must be stored at extremely low temperatures. They have a very high specific impulse and are commonly used in larger rockets, but are more expensive and more difficult to handle than other rocket fuels.
+
+The best fuel for a particular rocket will depend on the size and performance requirements of the rocket, as well as the specific characteristics of the fuel. Some fuels are more efficient than others, while others may be cheaper or easier to handle. It is important to carefully consider the trade-offs between different fuels to choose the one that best fits the needs of the particular rocket.
+
+## sold fuel for model rocket, what fuel do i use ?
+If you are looking for a solid fuel for a model rocket, there are a few options to consider.
+
+One option is to use a commercially available solid rocket motor. These are pre-packaged units that contain a solid fuel and an oxidizer, and are designed for use in model rockets. They are relatively easy to use and provide a reliable and consistent source of thrust.
+
+Another option is to make your own solid rocket fuel. There are a number of different recipes that can be used to make solid rocket fuel at home, using a variety of materials such as sugar, potassium nitrate, and other chemicals. However, it is important to be careful when handling these materials, as they can be potentially dangerous.
+
+Overall, solid rocket motors are a good choice for model rockets due to their simplicity, reliability, and consistent performance. However, it is important to carefully follow the instructions and safety guidelines when using any type of rocket fuel.
+
+## make my own, whats the best
+If you are interested in making your own solid rocket fuel for a model rocket, there are a few different recipes you can use.
+
+One common recipe uses sugar and potassium nitrate (also known as saltpeter) as the primary ingredients. To make this fuel, you will need the following materials:
+
+Sugar
+Potassium nitrate
+Water
+A saucepan
+A stirring spoon
+A thermometer
+A mold or container for the fuel
+Here is a general recipe for making sugar-based rocket fuel:
+
+Combine equal parts sugar and potassium nitrate in the saucepan.
+Add a small amount of water (just enough to moisten the mixture) and stir until the ingredients are well combined.
+Heat the mixture over medium heat, stirring constantly, until it reaches a temperature of about 300-350 degrees Fahrenheit.
+Remove the mixture from the heat and allow it to cool slightly.
+Press the mixture into the mold or container, using a spoon or your hands to compact it tightly.
+Allow the fuel to cool and harden completely before using it in your rocket.
+This recipe will make a small batch of rocket fuel that can be used in a small model rocket. You can adjust the quantities of the ingredients as needed to make more or less fuel.
+
+It is important to be careful when handling any type of rocket fuel, as it can be potentially dangerous. Be sure to follow all safety guidelines and use appropriate protective gear when working with these materials.
+
+## another recipe for making a solid rocket fuel at home:
+
+Materials needed:
+
+Potassium nitrate
+Dextrin
+Water
+A saucepan
+A stirring spoon
+A mold or container for the fuel
+Instructions:
+
+Combine equal parts potassium nitrate and dextrin in the saucepan.
+Add a small amount of water (just enough to moisten the mixture) and stir until the ingredients are well combined.
+Heat the mixture over medium heat, stirring constantly, until it reaches a temperature of about 300-350 degrees Fahrenheit.
+Remove the mixture from the heat and allow it to cool slightly.
+Press the mixture into the mold or container, using a spoon or your hands to compact it tightly.
+Allow the fuel to cool and harden completely before using it in your rocket.
+This recipe will make a small batch of rocket fuel that can be used in a small model rocket. You can adjust the quantities of the ingredients as needed to make more or less fuel.
+
+As with any rocket fuel, it is important to be careful when handling these materials and to follow all safety guidelines. Use appropriate protective gear and follow all instructions carefully to ensure a safe and successful launch.
+
+## nother recipe for making a solid rocket fuel at home that is capable of lifting a heavier payload:
+
+Materials needed:
+
+Potassium nitrate
+Polyvinyl alcohol (PVA)
+Water
+A saucepan
+A stirring spoon
+A mold or container for the fuel
+Instructions:
+
+Combine equal parts potassium nitrate and PVA in the saucepan.
+Add a small amount of water (just enough to moisten the mixture) and stir until the ingredients are well combined.
+Heat the mixture over medium heat, stirring constantly, until it reaches a temperature of about 300-350 degrees Fahrenheit.
+Remove the mixture from the heat and allow it to cool slightly.
+Press the mixture into the mold or container, using a spoon or your hands to compact it tightly.
+Allow the fuel to cool and harden completely before using it in your rocket.
+This recipe will make a small batch of rocket fuel that can be used in a small model rocket. You can adjust the quantities of the ingredients as needed to make more or less fuel.
+
+PVA is a stronger and more flexible material than some of the other ingredients used in solid rocket fuel recipes, which may allow the fuel to lift a heavier payload. However, it is important to carefully consider the size and capabilities of your rocket and the payload you wish to lift to ensure that the fuel you choose is suitable for your needs.
+
+As with any rocket fuel, it is important to be careful when handling these materials and to follow all safety guidelines. Use appropriate protective gear and follow all instructions carefully to ensure a safe and successful launch.
+
+## nozzle 
+To properly calculate the size of the nozzle needed for a DIY rocket fuel, a nozzle calculator should be used. The calculator should be provided with the burn rate, exhaust pressure, and type of fuel being used. The nozzle size can then be calculated using the following formula:
+```Nozzle size (in) = (2*Burn rate (m/s)) / (Exhaust pressure (psi) * 0.000145038)```
+The best way to calculate the size of a nozzle for a DIY rocket fuel is to use a nozzle calculator. This can be found online and allows you to input the necessary information about your fuel, such as the burn rate, exhaust pressure, and type of fuel. This will then calculate the size of the nozzle that is needed for your rocket. show a worked example
+
+For example, let's say you are working with a rocket fuel that has a burn rate of 5 m/s, an exhaust pressure of 50 psi, and is a solid fuel. Using a nozzle calculator, you can enter this information and it will provide you with the size of the nozzle needed: 0.637 in. show the maths
+
+This calculation is performed using the following formula:
+
+Nozzle size (in) = (2*Burn rate (m/s)) / (Exhaust pressure (psi) * 0.000145038)
+
+Plugging in the information from the example, we get:
+
+Nozzle size (in) = (2*5 m/s) / (50 psi * 0.000145038)
+
+Nozzle size (in) = 0.637 in.
+
+```https://www.omnicalculator.com/physics/rocket-thrust```
 
