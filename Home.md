@@ -7,11 +7,8 @@ The units of specific impulse are distance per time, which can be thought of as 
 
 The specific impulse of a rocket is a measure of how efficiently the engine uses its fuel to generate thrust. It is determined by the characteristics of the fuel and the design of the engine.
 
-Sugar and potassium nitrate (also known as saltpeter) can be used as a fuel for a rocket engine. In this case, the specific impulse of the rocket will depend on the ratio of sugar to potassium nitrate in the fuel mixture, as well as the design of the engine.
-
-Sugar and potassium nitrate have a relatively low specific impulse compared to other rocket fuels, such as hydrocarbons or solid rocket motors. This means that a rocket using sugar and potassium nitrate as fuel will require a larger mass of fuel to generate a given amount of thrust compared to a rocket using a more efficient fuel.
-
-It is worth noting that sugar and potassium nitrate are not typically used as the primary fuel for rockets, as they do not have the necessary energy density or performance characteristics. They are more commonly used as a fuel for small model rockets or as a component in hybrid rocket engines.
+## Sugar and potassium nitrate 
+(also known as saltpeter) can be used as a fuel for a rocket engine. In this case, the specific impulse of the rocket will depend on the ratio of sugar to potassium nitrate in the fuel mixture, as well as the design of the engine. Sugar and potassium nitrate have a relatively low specific impulse compared to other rocket fuels, such as hydrocarbons or solid rocket motors. This means that a rocket using sugar and potassium nitrate as fuel will require a larger mass of fuel to generate a given amount of thrust compared to a rocket using a more efficient fuel. It is worth noting that sugar and potassium nitrate are not typically used as the primary fuel for rockets, as they do not have the necessary energy density or performance characteristics. They are more commonly used as a fuel for small model rockets or as a component in hybrid rocket engines.
 
 ## eg
 Let's say we have a small model rocket with a mass of 0.5 kg, and we want to calculate the specific impulse of its engine. The rocket has a thrust of 10 N and a burn time of 2 seconds. During this time, the engine consumes 0.1 kg of fuel.
