@@ -196,10 +196,7 @@ We can see that even with a smaller mass for the rocket, we are still able to re
 We can continue iterating
 
 
+## rocket motor classification
+- https://en.wikipedia.org/wiki/Model_rocket_motor_classification
 
-
-
-
-
-## https://en.wikipedia.org/wiki/Model_rocket_motor_classification
 
