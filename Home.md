@@ -346,9 +346,9 @@ Nozzle size (in) = (2*5 m/s) / (50 psi * 0.000145038)
 Nozzle size (in) = 0.637 in.
 ```
 
-https://www.omnicalculator.com/physics/rocket-thrust
+- https://www.omnicalculator.com/physics/rocket-thrust
 
+///////////////////
 
-## ROCKET ENGINE From Table SALTROCKET ENGINE From Table SALT
 
 
