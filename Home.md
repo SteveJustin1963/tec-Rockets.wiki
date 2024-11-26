@@ -351,4 +351,23 @@ Nozzle size (in) = 0.637 in.
 ///////////////////
 
 
+Electric Solid Propellants (ESPs) are a class of high-performance plastisol propellants that can be ignited and controlled through the application of an electric current. Unlike traditional propellants, ESPs can be reliably ignited at precise intervals and durations, without the need for moving parts, and are insensitive to flames or electrical sparks. 
+
+Research has focused on developing ESPs suitable for Insensitive Munitions (IM) that are environmentally friendly and easy to manufacture. Innovations include "igniterless" ESP rocket motors that utilize inert metal electrodes for ignition instead of pyrotechnic systems. These motors have been demonstrated at a 1-inch diameter scale, showing good performance in fast cook-off IM tests. Additionally, static tests of 200 lbf thrust class ESP motors have been conducted, ignited using electrical initiation systems without pyrotechnics. Formulations for minimum signature propellants containing boron are also undergoing qualification testing for potential defense and commercial applications.
+
+ESPs are being explored for high-temperature applications due to their stability under such conditions. However, their chemistry can change at elevated temperatures, affecting performance and safety. Simulations of ESP thermochemistry at high temperatures have shown that high-performance ESPs possess higher enthalpy compared to traditional materials like Teflon. This can lead to "frozen flow losses," where energy is stored internally in the gas rather than being used for thrust. Understanding these changes is crucial for improving ESP performance in applications such as ablation pulsed plasma thrusters, pyrotechnics, or laser ablation. 
+
+Hydroxylammonium nitrate (HAN) is an inorganic compound derived from hydroxylamine and nitric acid. It is a hygroscopic solid, meaning it absorbs moisture from the air, and is unstable due to the presence of both a reducing agent (the hydroxylammonium cation) and an oxidizer (the nitrate anion). This instability is similar to that of ammonium nitrate. HAN is typically handled as an aqueous solution, which is corrosive and toxic. Solid HAN is also unstable, especially in the presence of metal salts. 
+
+HAN-based propellants are considered potential "green" alternatives to traditional propellants like hydrazine, offering higher performance and reduced toxicity. For instance, a new composition of HAN-based solution containing ammonium nitrate, methanol, and water has been developed as a monopropellant for reaction control systems, providing a 20% higher specific impulse and 1.4 times higher density compared to hydrazine, along with a lower freezing point and toxicity. 
+
+The production of ESPs involves mixing ingredients such as hydroxylammonium nitrate and polyvinyl alcohol to form a plastisol, which is then shaped and cured into the desired form. This process requires specialized equipment and expertise, and the materials may not be widely available. Currently, companies like Digital Solid State Propulsion (DSSP) in Reno, USA, are known producers of ESPs. 
+
+In summary, ESPs represent a significant advancement in propulsion technology, offering controllable ignition and improved safety. Ongoing research aims to enhance their performance and applicability in various high-temperature environments. 
+
+/////////////////
+
+
+
+
 
